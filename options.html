@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiple Time Zones for Thunderbird</title>
+<style>
+  :root { color-scheme: light dark; font: menu; }
+  body { max-width: 40rem; margin: 8vh auto; padding: 1rem; }
+  p { line-height: 1.55; }
+  fieldset { border: 0; padding: 0; margin: 1.5rem 0; }
+  .row, footer { display: flex; gap: .75rem; align-items: end; margin-block: .8rem; }
+  label { display: grid; gap: .3rem; }
+  label:first-child { flex: 1; min-width: 0; }
+  input, button { font: inherit; padding: .55rem; border-radius: .35rem; }
+  input { min-width: 0; border: 1px solid GrayText; }
+  button { cursor: pointer; border: 1px solid transparent; }
+  button:disabled { cursor: default; }
+  button[type=submit] { margin-inline-start: auto; background: AccentColor; color: AccentColorText; }
+  footer { align-items: center; }
+</style>
+<h1>Multiple Time Zones for Thunderbird</h1>
+<p>Choose up to five time zones to show beside the calendar clock in Day and Week views. Columns appear from left to right in the order below.</p>
+<form>
+  <fieldset>
+    <legend><strong>Extra time zones</strong></legend>
+    <div id="rows"></div>
+    <button type="button" id="add">+ Add time zone</button>
+  </fieldset>
+  <fieldset>
+    <legend><strong>Column spacing</strong> · <output id="pixels" for="spacing"></output></legend>
+    <label>Horizontal padding on each side of a time zone
+      <input type="range" id="spacing" min="0" max="24" step="1">
+    </label>
+  </fieldset>
+  <footer>
+    <button type="button" id="reset">Restore defaults</button>
+    <output role="status"></output>
+    <button type="submit">Save changes</button>
+  </footer>
+</form>
+<hr>
+<p><strong>Cal</strong> is Thunderbird’s calendar time. Select a day in Week view to compare times for that date. A small <strong>+1</strong> or <strong>−1</strong> indicates the next or previous day. Hover over a time to see the full date.</p>
+<template>
+  <div class="row">
+    <label>Time zone<input list="zones" required placeholder="Asia/Tokyo" autocomplete="off"></label>
+    <label>Label<input size="7" maxlength="6" required placeholder="Tokyo"></label>
+    <button type="button">Remove</button>
+  </div>
+</template>
+<datalist id="zones"></datalist>
+<script src="defaults.js"></script>
+<script src="options.js"></script>
+</html>

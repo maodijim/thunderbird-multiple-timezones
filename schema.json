@@ -1,0 +1,26 @@
+[
+  {
+    "namespace": "timeColumns",
+    "functions": [{
+      "name": "configure",
+      "type": "function",
+      "async": true,
+      "parameters": [{
+        "name": "zones",
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "zone": { "type": "string" },
+            "label": { "type": "string" }
+          }
+        }
+      }, {
+        "name": "spacing",
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 24
+      }]
+    }]
+  }
+]

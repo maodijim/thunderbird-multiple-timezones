@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Multiple Time Zones for Thunderbird</title>
+  <defs>
+    <linearGradient id="cover" x2="0.7" y2="1">
+      <stop stop-color="#349bff"/>
+      <stop offset="1" stop-color="#2445c8"/>
+    </linearGradient>
+    <linearGradient id="page" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#dceeff"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="16" width="120" height="104" rx="22" fill="url(#cover)"/>
+  <path fill="url(#page)" d="M10 46h108v51a16 16 0 0 1-16 16H26a16 16 0 0 1-16-16Z"/>
+  <g stroke-linecap="round" fill="none">
+    <path stroke="#152d72" stroke-width="12" d="M34 11v17m60-17v17"/>
+    <path stroke="#fff" stroke-width="6" d="M52 31h24"/>
+    <circle cx="39" cy="79" r="22" fill="#2455cf"/>
+    <circle cx="89" cy="79" r="22" fill="#008986"/>
+    <path stroke="white" stroke-width="6" stroke-linejoin="round" d="M39 65v14l-9-6m59-8v14l10 5"/>
+  </g>
+</svg>
