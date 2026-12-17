@@ -3,7 +3,7 @@
   "name": "Multiple Time Zones for Thunderbird",
   "homepage_url": "https://github.com/maodijim/thunderbird-multiple-timezones",
   "description": "Compare up to five extra time zones side by side in Thunderbird’s Day and Week calendar views.",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "icons": {
     "16": "icons/calendar-16.png",
     "32": "icons/calendar-32.png",
@@ -14,7 +14,8 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "{9a9e59a8-fa00-42c3-a983-6701b7b7ac7d}",
-      "strict_min_version": "128.0"
+      "strict_min_version": "128.0",
+      "update_url": "https://github.com/maodijim/thunderbird-multiple-timezones/releases/latest/download/updates.json"
     }
   },
   "permissions": ["storage"],

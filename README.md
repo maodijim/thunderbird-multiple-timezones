@@ -10,6 +10,10 @@ Compare up to five extra time zones side by side in Thunderbird’s **Day** and 
 
 The extension uses Thunderbird’s privileged Experiment API to insert labels into the calendar window. This triggers Thunderbird’s full-access permission prompt. Settings are stored locally.
 
+## Updates
+
+If you installed 1.2.6 or earlier, install the latest XPI over your existing copy once. Starting with 1.2.7, Thunderbird checks GitHub Releases for updates and installs them according to your add-on update settings. To check manually, open **Add-ons and Themes → Extensions → ⚙ → Check for Updates**.
+
 ## Scheduling
 
 The default clocks are UTC, New York and London. Choose up to five IANA time zones, give each a short label, and save. Remove all rows and save to hide the extra clocks.
@@ -65,4 +69,4 @@ git tag "$tag"
 git push origin "$tag"
 ```
 
-GitHub Actions checks the version, runs the tests, builds and verifies the XPI, then publishes it as a GitHub Release asset with generated release notes.
+GitHub Actions checks the version, runs the tests, builds and verifies the XPI, then publishes it alongside `updates.json`. Thunderbird reads the [latest release's update manifest](https://github.com/maodijim/thunderbird-multiple-timezones/releases/latest/download/updates.json), which includes the version-specific XPI URL and its SHA-256 checksum. Keep both assets on every release marked Latest.
