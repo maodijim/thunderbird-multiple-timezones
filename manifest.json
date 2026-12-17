@@ -14,8 +14,7 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "{9a9e59a8-fa00-42c3-a983-6701b7b7ac7d}",
-      "strict_min_version": "128.0",
-      "strict_max_version": "162.*"
+      "strict_min_version": "128.0"
     }
   },
   "permissions": ["storage"],

@@ -42,7 +42,9 @@ In Week view, select the meeting day first. The shared clock column uses that da
 
 ## Development
 
-The manifest targets Thunderbird 128.0 through 162.*. Day and Week views were smoke-tested headlessly on macOS with 128.14.0 ESR, 140.0 ESR, 153.0 ESR and 162.0. The Experiment uses Thunderbird’s calendar properties first and falls back to looking up the header, time scale, hour rows and selected date in the calendar DOM. If it cannot identify a date and 24 hour rows, it skips adding columns to that view.
+The manifest requires Thunderbird 128.0 or later and sets no upper version limit. Day and Week views were smoke-tested headlessly on macOS with 128.14.0 ESR, 140.0 ESR, 153.0 ESR and 162.0. Changes to Thunderbird’s calendar interface may affect compatibility with newer versions.
+
+The Experiment uses Thunderbird’s calendar properties first and falls back to looking up the header, time scale, hour rows and selected date in the calendar DOM. If it cannot identify a date and 24 hour rows, it skips adding columns to that view.
 
 For temporary development installs, load `manifest.json` in Thunderbird’s add-on debugger.
 
@@ -63,4 +65,4 @@ git tag "$tag"
 git push origin "$tag"
 ```
 
-GitHub Actions checks the version, runs the tests, builds and verifies the XPI, then publishes it as a GitHub Release asset with generated release notes. Submission to Thunderbird Add-ons is separate.
+GitHub Actions checks the version, runs the tests, builds and verifies the XPI, then publishes it as a GitHub Release asset with generated release notes.
